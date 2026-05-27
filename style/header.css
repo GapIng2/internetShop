@@ -42,6 +42,10 @@ a {
     gap: 50px;
 }
 
+.navigation a {
+    color: #000000;
+}
+
 .header-right {
    display: flex;
    align-items: center;
